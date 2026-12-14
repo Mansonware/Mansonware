@@ -28,7 +28,7 @@ Na **Mansonware**, desenvolvo produtos e soluções com foco em experiência do 
 | Projeto | Descrição | Explorar |
 | :--- | :--- | :--- |
 | **Mansonware** | Portfólio de serviços digitais, sistemas e automações sob medida. | [Site](https://mansonware-portfolio.vercel.app) · [Código](https://github.com/Mansonware/mansonware-portfolio) |
-| **Manson Cyber Lab** | Plataforma educacional de cibersegurança e aprendizado prático. | [Plataforma](https://manson-cyber-lab.vercel.app/) |
+| **Manson Cyber Lab** | Plataforma educacional de cibersegurança e aprendizado prático. | [Plataforma](https://manson-cyber-lab.mansonware-club.workers.dev) |
 | **Dev no Bolso** | Plataforma de ensino de programação pelo celular, com IA e área do aluno. | [Site](https://dev-no-bolso.vercel.app) · [Código](https://github.com/Mansonware/dev-no-bolso) |
 | **System Intelligence** | Ferramenta Python para diagnóstico e monitoramento de sistemas. | [Código](https://github.com/Mansonware/system_info) |
 | **Site Generator** | Gerador de sites HTML, CSS e JS com Python. | [Código](https://github.com/Mansonware/site-generator-python) |
