@@ -3,9 +3,9 @@
 
   <h3>Transformando ideias em produtos digitais e automações reais.</h3>
 
-  <a href="https://mansonware-portfolio.vercel.app"><img src="https://img.shields.io/badge/PORTF%C3%93LIO-101820?style=for-the-badge&logo=vercel&logoColor=5eead4" alt="Portfólio e contato" /></a>
+  <a href="https://mansonware-portfolio.mansonware-club.workers.dev"><img src="https://img.shields.io/badge/PORTF%C3%93LIO-101820?style=for-the-badge&logo=vercel&logoColor=5eead4" alt="Portfólio e contato" /></a>
   <a href="https://github.com/Mansonware?tab=repositories"><img src="https://img.shields.io/badge/PROJETOS-101820?style=for-the-badge&logo=github&logoColor=5eead4" alt="Repositórios" /></a>
-  <a href="https://mansonware-portfolio.vercel.app"><img src="https://img.shields.io/badge/VAMOS_CONVERSAR-34d399?style=for-the-badge&logoColor=black" alt="Vamos conversar" /></a>
+  <a href="https://mansonware-portfolio.mansonware-club.workers.dev"><img src="https://img.shields.io/badge/VAMOS_CONVERSAR-34d399?style=for-the-badge&logoColor=black" alt="Vamos conversar" /></a>
 </div>
 
 ## 01 / Sobre mim
@@ -27,7 +27,7 @@ Na **Mansonware**, desenvolvo produtos e soluções com foco em experiência do 
 
 | Projeto | Descrição | Explorar |
 | :--- | :--- | :--- |
-| **Mansonware** | Portfólio de serviços digitais, sistemas e automações sob medida. | [Site](https://mansonware-portfolio.vercel.app) · [Código](https://github.com/Mansonware/mansonware-portfolio) |
+| **Mansonware** | Portfólio de serviços digitais, sistemas e automações sob medida. | [Site](https://mansonware-portfolio.mansonware-club.workers.dev) · [Código](https://github.com/Mansonware/mansonware-portfolio) |
 | **Manson Cyber Lab** | Plataforma educacional de cibersegurança e aprendizado prático. | [Plataforma](https://manson-cyber-lab.mansonware-club.workers.dev) |
 | **Dev no Bolso** | Plataforma de ensino de programação pelo celular, com IA e área do aluno. | [Site](https://dev-no-bolso.vercel.app) · [Código](https://github.com/Mansonware/dev-no-bolso) |
 | **System Intelligence** | Ferramenta Python para diagnóstico e monitoramento de sistemas. | [Código](https://github.com/Mansonware/system_info) |
@@ -66,7 +66,7 @@ Estudos em segurança de aplicações, redes, Linux e ferramentas de análise em
 <div align="center">
   <h3>Tem um problema que pode ser resolvido com tecnologia?</h3>
   <p>Aberto a oportunidades profissionais, projetos e parcerias.</p>
-  <a href="https://mansonware-portfolio.vercel.app"><strong>Conheça meu trabalho e entre em contato</strong></a>
+  <a href="https://mansonware-portfolio.mansonware-club.workers.dev"><strong>Conheça meu trabalho e entre em contato</strong></a>
   <br/><br/>
   <sub>MANSONWARE / BUILD · AUTOMATE · SECURE</sub>
 </div>
